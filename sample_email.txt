@@ -1,0 +1,19 @@
+From: Security Team <security@example.com>
+To: user@example.com
+Subject: URGENT - Verify Your Account
+Return-Path: <alerts@example.net>
+Authentication-Results: example.com; spf=fail; dkim=fail; dmarc=fail
+Received: from mail.example.net by example.com
+
+Hello,
+
+URGENT! Action required.
+
+Your account has been temporarily suspended.
+Please verify your account immediately within 24 hours.
+
+Click here:
+http://192.168.1.100/verify
+
+Thank you,
+Security Team
